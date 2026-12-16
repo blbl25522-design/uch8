@@ -1,0 +1,1105 @@
+# UCHArabic translation table. Format: term<TAB>Arabic   (\n = new line)
+# Lines starting with @ translate literal English text that the game sets from code: @English<TAB>Arabic
+Keyboard	لوحة المفاتيح
+New Version Available	يرجى التحديث لآخر إصدار
+Press	اضغط
+ReconnectController	أعد توصيل اليد
+Shared Controller Couch	كنبة اليد المشتركة
+Ultimate Chicken Horse	ألتميت\nتشكن هورس
+Ultimate Chicken Horse -SingleLine	ألتميت تشكن هورس
+Player1	اللاعب 1
+Help/HelpTitle	مساعدة ونصائح
+Help/Tip_Title_1	ما هي ألتميت تشكن هورس؟
+Help/Tip_Content_1	في ألتميت تشكن هورس تتناوب أنت وأصدقاؤك بين بناء المرحلة ومحاولة الوصول إلى العلم في نهايتها. لا تحصل على نقاط إلا إذا فشل أحدهم، فاجعلها صعبة بما يكفي لتكون تحدياً، لكن ليست صعبة لدرجة أنك لا تستطيع تجاوزها بنفسك.
+Help/Tip_Title_2	ما هو وضع الحفلة؟
+Help/Tip_Content_2	وضع الحفلة هو الوضع الأساسي في اللعبة. في بداية كل جولة يحصل اللاعبون على قطع عشوائية للبناء، ثم يركض الجميع في المرحلة ويحاولون الوصول إلى العلم.
+Help/Tip_Title_3	ما هو الوضع الإبداعي؟
+Help/Tip_Content_3	على عكس وضع الحفلة حيث يختار اللاعبون من 4-5 قطع عشوائية فقط، يسمح الوضع الإبداعي باختيار أي قطعة من اللعبة للبناء قبل السباق نحو العلم.
+Help/Tip_Title_4	ما هو وضع اللعب الحر؟
+Help/Tip_Content_4	اللعب الحر بلا قواعد ولا نقاط. ابنِ ما تريد كما تريد وتنقّل بحرية بين البناء والركض. استخدمه للتدريب أو التجربة أو الإبداع. يمكنك حفظ المراحل التي تصنعها ورفعها للعالم كمراحل حفلة أو تحدٍّ.
+Help/Tip_Title_5	ما هو وضع التحدي؟
+Help/Tip_Content_5	في وضع التحدي الهدف الوحيد هو الركض في مراحل صنعها اللاعبون والوصول إلى العلم. ولتحدٍّ أكبر، حاول تسجيل أسرع وقت لتظهر في لوحة الصدارة العالمية! يمكنك اللعب وحدك أو مع أصدقائك.\n\nولتحدٍّ إضافي، حاول الوصول للنهاية مع جمع كل العملات.
+Help/Tip_Title_6	نصيحة: الركض السريع
+Help/Tip_Content_6	لتركض أسرع وتقفز أبعد، اضغط مطولاً على زر الركض. راجع قائمة الخيارات لمعرفة كل الأزرار.
+Help/Tip_Title_7	نصيحة: القفز على الجدران
+Help/Tip_Content_7	يمكنك القفز على الجدران والانزلاق عليها ثم القفز منها. يمكنك تكرار ذلك عدة مرات متتالية، حتى على نفس الجدار، لتصل لارتفاع أعلى.
+Help/Tip_Title_8	نصيحة: موازن النقاط
+Help/Tip_Content_8	موازن النقاط في أسفل يمين بيت الشجرة يسمح لك بتقليل النقاط التي تحصل عليها في وضعي الحفلة والإبداعي. استخدمه لتعادل الفرص عندما تلعب مع أصدقاء أقل خبرة. اقفز على الأزرار لتغيير قيمة نقاطك. يمكنك تغيير نقاطك أنت فقط وتقليلها فقط.
+Help/Tip_Title_9	نصيحة: كنبة اليد المشتركة
+Help/Tip_Content_9	إذا لم تكن هناك أيادٍ كافية للجميع، يمكن لعدة لاعبين مشاركة يد واحدة. بعد أن يختار لاعب شخصيته، امشِ إلى الكنبة على يسار بيت الشجرة واضغط زر القفز للجلوس. ثم أعطِ اليد لشخص آخر ليختار شخصيته. عند اللعب سيتناوب الجميع بدل اللعب معاً، ولن تتمكن إلا من اللعب في الوضع الإبداعي.
+Help/Tip_Title_10	نصيحة: العسل
+Help/Tip_Content_10	العسل يبطئك ويصعّب القفز منه، لكن يمكن استخدامه أيضاً للصق القطع الثابتة بالقطع المتحركة لبناء آلات متحركة أكبر.
+Help/Tip_Title_11	نصيحة: المدافع والبوابات تعيد توجيه المقذوفات
+Help/Tip_Content_11	المقذوف الذي يصيب مدفعاً أو بوابة نقل سيُطلق أو يُنقل، تماماً مثل الشخصيات!
+Help/Tip_Title_12	نصيحة: الاستسلام
+Help/Tip_Content_12	أحياناً بعد إضافة قطع أكثر للمرحلة قد تصبح مستحيلة. في هذه الحالة يمكنك القفز نحو موتك أو الركض نحو فخ أو الضغط مطولاً على زر الاستسلام لتموت وتسمح للعبة بالمتابعة. راجع قائمة الخيارات لمعرفة كل الأزرار.
+Help/Tip_Title_13	نصيحة: لماذا لا تقتل الفخاخ اللاعبين؟!
+Help/Tip_Content_13	أثناء اللعب أونلاين قد ترى لاعباً يُصاب بفخ على شاشتك لكنه لا يموت! يحدث هذا غالباً بسبب تأخر الشبكة. في اللعب أونلاين تُحسب الفيزياء محلياً حتى تكون الحركة سريعة الاستجابة، ولن تموت إلا من الفخاخ التي تراها على شاشتك. على شاشة اللاعب الآخر ربما كانت الفخاخ في مكان مختلف ونجح في تفاديها!
+Help/Tip_Title_14	نصيحة: الانزلاق البطيء والسريع
+Help/Tip_Content_14	أثناء الانزلاق على جدار، اضغط للأعلى لتنزلق أبطأ، أو للأسفل لتنزلق أسرع. هذه طريقة رائعة لتفادي الفخاخ.
+CharacterNames/Axolotl	أكسولوتل
+CharacterNames/Bunny	أرنب
+CharacterNames/Chameleon	حرباء
+CharacterNames/Chicken	دجاجة
+CharacterNames/ChickenArara	زي الببغاء للدجاجة
+CharacterNames/Elephant	فيل
+CharacterNames/Horse	حصان
+CharacterNames/Macaw	ببغاء
+CharacterNames/Mammoth	ماموث
+CharacterNames/Monkey	قرد
+CharacterNames/Raccoon	راكون
+CharacterNames/Ram	كبش
+CharacterNames/RealBunny	أرنب غير آلي
+CharacterNames/RedPanda	باندا حمراء
+CharacterNames/RobotMonkey	قرد آلي
+CharacterNames/Sheep	خروف
+CharacterNames/Skunk	ظربان
+CharacterNames/Squirrel	سنجاب
+CharacterNames/WinMessage/Axolotl	أكسولوتل
+CharacterNames/WinMessage/Bunny	أرنب
+CharacterNames/WinMessage/Chameleon	حرباء
+CharacterNames/WinMessage/Chicken	دجاجة
+CharacterNames/WinMessage/Elephant	فيل
+CharacterNames/WinMessage/Horse	حصان
+CharacterNames/WinMessage/Macaw	ببغاء
+CharacterNames/WinMessage/Mammoth	ماموث
+CharacterNames/WinMessage/Monkey	قرد
+CharacterNames/WinMessage/Raccoon	راكون
+CharacterNames/WinMessage/Ram	كبش
+CharacterNames/WinMessage/RealBunny	أرنب غير آلي
+CharacterNames/WinMessage/RedPanda	باندا حمراء
+CharacterNames/WinMessage/RobotMonkey	قرد آلي
+CharacterNames/WinMessage/Sheep	خروف
+CharacterNames/WinMessage/Skunk	ظربان
+CharacterNames/WinMessage/Squirrel	سنجاب
+CharacterNames/WinMessage/Zebra	حمار وحشي
+CharacterNames/Zebra	حمار وحشي
+CharacterNames/Snake	ثعبان
+CharacterNames/WinMessage/Snake	ثعبان
+CharacterNames/Cobra	كوبرا
+CharacterNames/WinMessage/Cobra	كوبرا
+CharacterNames/Hippo	فرس النهر
+CharacterNames/WinMessage/Hippo	فرس النهر
+CharacterNames/Triceratops	ترايسيراتوبس
+CharacterNames/WinMessage/Triceratops	ترايسيراتوبس
+CharacterNames/Turtle	سلحفاة
+CharacterNames/WinMessage/Turtle	سلحفاة
+CharacterNames/Armadillo	أرماديلو
+CharacterNames/WinMessage/Armadillo	أرماديلو
+CharacterNames/Panda	باندا
+CharacterNames/WinMessage/Panda	باندا
+CharacterNames/Bear	دب
+CharacterNames/WinMessage/Bear	دب
+CharacterNames/Fox	ثعلب
+CharacterNames/WinMessage/Fox	ثعلب
+CharacterNames/DireWolf	ذئب رهيب
+CharacterNames/WinMessage/DireWolf	ذئب رهيب
+CharacterNames/Platypus	خلد الماء
+CharacterNames/WinMessage/Platypus	خلد الماء
+CharacterNames/Toucan	طوقان
+CharacterNames/WinMessage/Toucan	طوقان
+Emote/Amazing	مذهل!
+Emote/BeRightBack	سأعود حالاً.
+Emote/Bomb	قنبلة!
+Emote/GlueHere	ألصق هنا!
+Emote/GoodIdea	فكرة جيدة!
+Emote/Goodbye	مع السلامة
+Emote/Goodgame	لعبة حلوة!
+Emote/GreatRun	ركضة رائعة!
+Emote/Hahaha	ههههه!
+Emote/Hello	مرحباً!
+Emote/Higher	أعلى!
+Emote/HurryUp	أسرع!
+Emote/Impossible	مستحيل!
+Emote/Lower	أخفض!
+Emote/MoreTraps	فخاخ أكثر!
+Emote/NiceOutfit	لبس حلو!
+Emote/No	لا
+Emote/NoProblem	لا مشكلة.
+Emote/Noooo	لااااا!
+Emote/NotThatone	ليس هذا!
+Emote/NotThere	ليس هناك!
+Emote/OMG	يا إلهي!
+Emote/Okay	حسناً!
+Emote/Ouch	آخ!
+Emote/OverHere	هنا!
+Emote/Rematch	إعادة؟
+Emote/SoClose	قريب جداً!
+Emote/Sorry	آسف!
+Emote/Thanks	شكراً!
+Emote/Thinking	أفكر...
+Emote/Title/Apologies	اعتذارات
+Emote/Title/Compliments	مجاملات
+Emote/Title/Design	تصميم
+Emote/Title/Greetings	تحيات
+Emote/Title/Information	معلومات
+Emote/Title/Reactions	ردود فعل
+Emote/TooEasy	سهلة جداً.
+Emote/UhOh	أوه أوه!
+Emote/WaitingForAFriend	أنتظر صديقاً.
+Emote/WellDone	أحسنت!
+Emote/WellPlayed	لعب جميل!
+Emote/Whoops	أوبس...
+Emote/Wow	واو!
+Emote/Yeah	نعم!
+Emote/Yes	نعم
+InGameText/Become Zombie	كن زومبي
+InGameText/Build	ابنِ
+InGameText/Ceiling	سقف
+InGameText/DeathPit	حفرة الموت
+InGameText/Fastest time to the End Wins	الأسرع للنهاية يفوز
+InGameText/First to reach the flag wins	أول من يصل للعلم يفوز!
+InGameText/Get Ready	استعد!
+InGameText/Give Up	استسلم
+InGameText/Hold to give up Part 1	اضغط مطولاً
+InGameText/Hold to give up Part 1Paren	(اضغط مطولاً
+InGameText/HoldToRetry	لإعادة المحاولة
+InGameText/HoldToRetryParen	لإعادة المحاولة)
+InGameText/Last Turn	الدور الأخير!
+InGameText/Loading	جارٍ التحميل...
+InGameText/LocalChallengeTimeWarning	تنبيه: لن تُحفظ الأوقات. ارفع هذه المرحلة إلى LevelNET لتفعيل لوحة الصدارة.
+InGameText/PlacementEndingIn	ينتهي الوضع خلال...
+InGameText/Respawn	العودة للحياة
+InGameText/RunTimerWarning	تنتهي الجولة خلال:
+InGameText/Start	ابدأ
+InGameText/Sudden Death	الموت المفاجئ
+InGameText/Switch	تبديل
+InGameText/Tied	تعادل!
+InGameText/Time to Beat	الوقت المطلوب
+InGameText/Tip_Hold_X_to_Run	للركض اضغط مطولاً:
+InGameText/Tip_ShoulderButtonRotate	لتدوير القطع اضغط:
+InGameText/To start	للبدء!
+InGameText/Wall	جدار
+InGameText/_2_Turns_Left	بقي دوران!
+InGameText/_3_Turns_Left	بقيت 3 أدوار!
+InGameText/goal	الهدف
+InGameText/hold to give up Part 2	للاستسلام
+InGameText/victory message Line 1	أنت
+InGameText/victory message Line 2	البطل
+InLobby/ChallengeModeButtonText	تحدي
+InLobby/ChatEnterText	اكتب نصاً...
+InLobby/Choose Character	اختر شخصية
+InLobby/Countdown Go	انطلق!
+InLobby/CreativeText	إبداعي
+InLobby/FreePlay Only	وضع اللعب الحر فقط
+InLobby/FreePlayButtonText	لعب حر
+InLobby/Leave	مغادرة
+InLobby/LevelEditor	محرر المراحل
+InLobby/Mode	الوضع
+InLobby/New	جديد
+InLobby/PartyText	حفلة
+InLobby/Pick Level	اختر مرحلة
+InLobby/Ready	جاهز
+InLobby/Rules	القواعد
+InLobby/SHARING	مشاركة
+InLobby/Score Balancer	موازن النقاط
+InLobby/ShareInstructions	اختر مرحلة أو اجلس على الكنبة\nلمشاركة هذه اليد
+InLobby/Starting	يبدأ
+InLobby/Voting	تصويت
+InLobby/autoStart	المضيف يبدأ اللعبة
+Inventory/All	الكل
+Inventory/Bomb	قنبلة
+Inventory/Cancel	إلغاء
+Inventory/Connector	وصلة
+Inventory/Copy	نسخ
+Inventory/CustomLevelParts	قطع المرحلة المخصصة
+Inventory/Damage	ضرر
+Inventory/Flip	قلب
+Inventory/Hazards	مخاطر
+Inventory/Honey	عسل
+Inventory/IndestructibleParts	قطع لا تُدمَّر
+Inventory/InventoryTitle	المخزون
+Inventory/Level Customization	تخصيص المرحلة
+Inventory/Moving things	أشياء متحركة
+Inventory/MovingParts	قطع متحركة
+Inventory/None	لا شيء
+Inventory/Pick Up	التقاط
+Inventory/PickAColor	اختر لوناً
+Inventory/Platforms	منصات
+Inventory/Rotate	تدوير
+Inventory/Sciency Stuff	أشياء علمية
+Inventory/SelectBackground	اختر الخلفية:
+Inventory/Shooty	مطلقات
+Inventory/Stash	تخزين
+LevelNames/Blank Level	مرحلة فارغة
+LevelNames/CrumblingBridge	الجسر المتهالك
+LevelNames/Dance Party	حفلة الرقص
+LevelNames/Desert	الهرم
+LevelNames/Iceberg	الجبل الجليدي
+LevelNames/Jungle	معبد الغابة
+LevelNames/Metal Plant	مصنع المعادن
+LevelNames/NuclearPlant	المحطة النووية
+LevelNames/Old House	القصر القديم
+LevelNames/Random	عشوائي
+LevelNames/Rooftops	الأسطح
+LevelNames/The Farm	المزرعة
+LevelNames/The Lab	المختبر
+LevelNames/The Pier	الرصيف
+LevelNames/TronLevel	الحاسوب المركزي
+LevelNames/Volcano	البركان
+LevelNames/Waterfall	الشلال
+LevelNames/Windmill	الطاحونة
+LevelNames/TheBallroom	قاعة الرقص
+LevelNames/SpaceLevel	الفضاء
+LevelNames/Rollercoaster	قطار الملاهي
+LevelNames/Metro	المترو
+LevelNames/Raft	الجزر
+LevelNames/WaterTower	البرج السام
+LevelNames/LevelEditor	محرر المراحل
+LevelNames/PictureFrame	إطار الصورة
+LevelNames/SpaceStation	محطة الفضاء
+MainMenuUpdate/Description	تجديد شامل، وضع تدريب، مراحل جديدة، أرنب والمزيد
+MainMenuUpdate/Description_PS4	تجديد شامل، وضع تدريب، مراحل جديدة، أرنب والمزيد
+MainMenuUpdate/Description_SWITCH	تجديد شامل، وضع تدريب، مراحل جديدة، أرنب والمزيد
+MainMenuUpdate/Description_XB1	تجديد شامل، وضع تدريب، مراحل جديدة، أرنب والمزيد
+MainMenuUpdate/Title	ألتميت شيب راكون - تحديث ضخم!
+MainMenuUpdate/Title_PS4	ألتميت شيب راكون - تحديث ضخم!
+MainMenuUpdate/Title_SWITCH	ألتميت شيب راكون - تحديث ضخم!
+MainMenuUpdate/Title_XB1	ألتميت شيب راكون - تحديث ضخم!
+Modifiers/Agony	قفزة الموتى
+Modifiers/AlmostZeroTag	تقريباً لا شيء
+Modifiers/Always	دائماً
+Modifiers/Big	كبير
+Modifiers/BlockEffects	تأثيرات القطع
+Modifiers/CharacterBig	كبير
+Modifiers/CharacterHuge	ضخم
+Modifiers/CharacterSize	حجم الشخصية
+Modifiers/CharacterSizeNormal	عادي
+Modifiers/CharacterTiny	صغير جداً
+Modifiers/CharacterWayBig	كبير جداً
+Modifiers/CharacterWayTiny	صغير للغاية
+Modifiers/DanceInvincibility	مناعة الرقص
+Modifiers/DoNotLoadLevelSpecificModifiers	لا تحمّل معدّلات المرحلة الخاصة
+Modifiers/DoNotLoadModifiersDescription	إذا فعّلت هذا الخيار ستُحمَّل المرحلة بالمعدّلات المختارة حالياً. ملاحظة: مراحل التحدي تحتفظ بالمعدّلات التي حُفظت بها.
+Modifiers/DoomsdayLava	حمم يوم القيامة
+Modifiers/DoomsdayMeteors	نيازك يوم القيامة
+Modifiers/Double	مزدوج
+Modifiers/Experimental	تجريبي
+Modifiers/Faster	أسرع
+Modifiers/Fastest	الأسرع
+Modifiers/FlipBoth	قلب الاتجاهين
+Modifiers/FlipLeftRight	قلب يمين/يسار
+Modifiers/FlipUpDown	قلب أعلى/أسفل
+Modifiers/Frictionless	بلا احتكاك
+Modifiers/GameSpeed	سرعة اللعبة
+Modifiers/Ghost	شبح
+Modifiers/Gravity	الجاذبية
+Modifiers/High	عالٍ
+Modifiers/Huge	ضخم
+Modifiers/Invisibility	الاختفاء
+Modifiers/Invisible	مخفي
+Modifiers/JetPackMode	وضع الحقيبة النفاثة
+Modifiers/JetPacksExclamation	حقائب نفاثة!
+Modifiers/Jump Strength	قوة القفز
+Modifiers/JumpHigh	عالٍ
+Modifiers/JumpLow	منخفض
+Modifiers/JumpNormal	عادي
+Modifiers/LevelEffects	تأثيرات المرحلة
+Modifiers/Low	منخفض
+Modifiers/Medium	متوسط
+Modifiers/MirrorControls	عكس التحكم
+Modifiers/MirrorLevel	عكس المرحلة
+Modifiers/ModifiersTitle	المعدّلات
+Modifiers/MoveBlockSpeed	سرعة القطع المتحركة
+Modifiers/MultiJump	قفز متعدد
+Modifiers/None	لا شيء
+Modifiers/Normal	عادي
+Modifiers/Off	إيقاف
+Modifiers/On	تشغيل
+Modifiers/PhysicsAndCharacter	الفيزياء
+Modifiers/PlayerPlayerCollisions	تصادم اللاعبين
+Modifiers/PlayersCollide	اللاعبون يتصادمون
+Modifiers/PostDeathBehaviour	بعد الموت
+Modifiers/PreviewInTreehouse	معاينة في بيت الشجرة
+Modifiers/PreviewModifiersInTreehouseLong	معاينة المعدّلات في بيت الشجرة
+Modifiers/ProjectileExplosions	انفجار المقذوفات
+Modifiers/ProjectileRateOfFire	معدل إطلاق المقذوفات
+Modifiers/ProjectileSpeed	سرعة المقذوفات
+Modifiers/Slower	أبطأ
+Modifiers/Slowest	الأبطأ
+Modifiers/Small	صغير
+Modifiers/SpeedNormal	عادي
+Modifiers/SprintSpeed	سرعة الحركة
+Modifiers/Tiny Hop	قفزة صغيرة
+Modifiers/Triple	ثلاثي
+Modifiers/Unlimited	بلا حدود
+Modifiers/Wacky	مجنون
+Modifiers/Walljumps	القفز على الجدران
+Modifiers/WeirdAndFun	غريب وممتع
+Modifiers/WhenMoving	عند الحركة
+Modifiers/WhenStationary	عند الثبات
+Modifiers/Zombie	زومبي
+Modifiers/Randomize	عشوائي
+Modifiers/CompetitiveRandomizerModifiers	عشوائية حقيقية
+Modifiers/CompetitiveRandomizerModifiersDescription	صندوق الحفلة يتجاهل رقم الجولة والصعوبة والفخاخ الموجودة. اختيار القطع يعتمد فقط على الاحتمالات المحددة في هذه الصفحة.
+Network/AFK Warning	تحذير عدم النشاط!
+Network/AFKKicker	طرد غير النشطين
+Network/All	الكل
+Network/AllPlayers	كل اللاعبين
+Network/AlreadyInLobby	لا يمكن الانضمام. أنت في لوبي بالفعل.
+Network/Always Off	متوقف دائماً
+Network/Always On	يعمل دائماً
+Network/America	أمريكا
+Network/Asia Pacific	آسيا والمحيط الهادئ
+Network/AreYouSureCancelKick	إلغاء تصويتك لطرد {0}؟
+Network/AreYouSureVoteToKick	تصويت لطرد {0}؟
+Network/AreyousureKick	هل أنت متأكد من طرد {0}؟
+Network/AutoDetect	كشف تلقائي
+Network/Blocked	محظور
+Network/ByCode	رمز خاص
+Network/CameraFollows	الكاميرا تتبع:
+Network/CancelKick	إلغاء الطرد
+Network/CannotOpenBrowser	لا يمكن فتح المتصفح بسبب قيود الشبكة.
+Network/ChatAndEmotes	الدردشة والتعابير
+Network/ChatEmotesOnly	التعابير فقط
+Network/ChatOff	إيقاف
+Network/ChatOn	تشغيل
+Network/Connect	اتصال
+Network/ConnectUnet	متصل بخادم Unity
+Network/Connecting P2P to	جارٍ الاتصال المباشر بـ
+Network/Connecting to Unity Relay Server	جارٍ الاتصال بخادم Unity
+Network/Created Unity Relay Server	تم إنشاء خادم Unity
+Network/Creating Unity Relay Server	جارٍ إنشاء خادم Unity
+Network/Creating_P1	جارٍ إنشاء
+Network/Creating_P2	لوبي Steam
+Network/Data/GameMode	وضع اللعب
+Network/Data/Host	المضيف
+Network/Data/LengthLimit	حد الطول
+Network/Data/MatchProgress	تقدم المباراة
+Network/Data/Players	اللاعبون
+Network/Data/PointLimit	نقاط الفوز
+Network/Data/Region	المنطقة
+Network/Disconnect	قطع الاتصال
+Network/DisconnectFromTheGame	قطع الاتصال باللعبة؟
+Network/Disconnected	انقطع الاتصال
+Network/EmoteLimitReached	وصلت لحد التعابير.
+Network/EnterCode	أدخل رمز الدعوة
+Network/Entered Lobby	دخلت اللوبي
+Network/Europe	أوروبا
+Network/FailedToConnectUnet	فشل الاتصال بخادم Unity
+Network/Find Public Games	ابحث عن ألعاب عامة
+Network/FriendInstructions	يمكن للأصدقاء الاتصال يدوياً بعنوان IP الخارجي إذا لم يعمل Steam.
+Network/FriendsIP	IP الصديق
+Network/FriendsOnly	الأصدقاء فقط
+Network/Game In Progress No Join	اللعبة جارية. لا يمكن الانضمام.
+Network/Game Version does not match	إصدار اللعبة لا يطابق المضيف. تحقق من التحديثات.
+Network/GameAbortedLoggedOut	أُلغيت اللعبة: المستخدم الرئيسي سجّل الخروج
+Network/GameAbortedNoNetwork	أُلغيت اللعبة: لا يوجد اتصال بالشبكة
+Network/GameControlSetupError	انقطع الاتصال: خطأ في مرحلة الإعداد!
+Network/Help	مساعدة
+Network/Host	استضافة
+Network/Host P2P	استضافة مباشرة
+Network/Host ended game	المضيف أنهى اللعبة
+Network/Host not available Refreshing search	المضيف غير متاح. جارٍ تحديث البحث.
+Network/HostGame	استضافة لعبة
+Network/Hosting P2P portforwarding required	استضافة مباشرة، يلزم فتح المنافذ
+Network/Hosting Started	بدأت الاستضافة
+Network/HostingOnPort	استضافة على المنفذ
+Network/HostingWithDefaultSettings	استضافة لعبة بالإعدادات الافتراضية...
+Network/Invalid Lobby	لوبي غير صالح. حاول مرة أخرى.
+Network/Invalid Twitch Channel	قناة Twitch غير صالحة:
+Network/Invite Friends	ادعُ أصدقاءك
+Network/InviteCode	رمز الدعوة
+Network/InviteOnly	بالدعوة فقط
+Network/Ip Address	عنوان IP
+Network/Join Friends	انضم للأصدقاء
+Network/Join Game	انضم للعبة
+Network/JoiningGameDotDotDot	جارٍ الانضمام للعبة...
+Network/JoiningRequest	ينضم
+Network/JoiningRequestNoName	جارٍ الانضمام...
+Network/Kick	طرد
+Network/Kick By Vote	تم طردك من اللعبة
+Network/Kicked By host	طردك المضيف من اللعبة
+Network/Kicked For Inactivity	تم طردك بسبب عدم النشاط
+Network/Leave	مغادرة
+Network/Leaving Lobby	مغادرة اللوبي
+Network/Leaving To main Menu	العودة للقائمة الرئيسية
+Network/Loading Main Menu	تحميل القائمة الرئيسية
+Network/Loading Treehouse	تحميل بيت الشجرة
+Network/LobbyCodeInstructions	يمكن للآخرين الانضمام لهذا اللوبي مباشرة بإدخال هذا الرمز في القائمة الرئيسية.
+Network/LobbyOptions	اللوبي
+Network/LobbyTag	وسم
+Network/LobbyTagColon	وسم:
+Network/LocalPlayers	لاعبون محليون
+Network/Manual Connection	اتصال يدوي
+Network/Match Quality	جودة المباراة
+Network/Mute	كتم
+Network/Name Visibility	ظهور الأسماء
+Network/NameAuto	تلاشي
+Network/NoLobbyForCode	لا يوجد لوبي بهذا الرمز
+Network/NotConnecteGameServers	غير متصل بخوادم اللعبة.
+Network/Online Options	خيارات الأونلاين
+Network/PlayerConnecting	لاعب يتصل...
+Network/PlayerKicked	طُرد من اللعبة
+Network/PlayerVotedToKick	صوّت لاعب لطرد {0}. اضغط زر "اللاعبون" في القائمة للتصويت.
+Network/Players	اللاعبون
+Network/Poor Connection	اتصال ضعيف
+Network/PressStartToJoin	اضغط Start للانضمام
+Network/Privacy	الخصوصية:
+Network/Private	خاص
+Network/Problem Connecting to match	مشكلة في الاتصال بالمباراة
+Network/Problem joining the lobby	مشكلة في الانضمام للوبي
+Network/ProblemConnectingToGameSparks	مشكلة في الاتصال بالخادم
+Network/ProblemSteam	لا يمكن إنشاء لوبي: مشكلة في Steam
+Network/Public	عام
+Network/Public games found	الألعاب العامة الموجودة:
+Network/Reason	السبب
+Network/Refresh Search	تحديث البحث
+Network/Refreshing Search	جارٍ تحديث البحث
+Network/Region	المنطقة:
+Network/Report	إبلاغ
+Network/Report Bug	الإبلاغ عن خطأ
+Network/Report Fun	تقرير المتعة
+Network/ReportPlayer	الإبلاغ عن لاعب
+Network/ReportPlayerCancel	إلغاء
+Network/ReportPlayerCommentsTitle	تعليقات/سبب
+Network/ReportPlayerDescription	اختر سبب الإبلاغ عن {0}
+Network/ReportPlayerSelectReason	اختر سبب الإبلاغ
+Network/ReportPlayerSharedInfoText	سيُرسل هذا البلاغ للمطورين مع سجل الدردشة ومعلومات المرحلة الحالية.
+Network/ReportPlayerSubmit	إرسال
+Network/ReportSubmitted	تم إرسال البلاغ
+Network/ReportUserReasons/Cheating	غش/اختراق/استغلال أخطاء
+Network/ReportUserReasons/DisruptiveBehaviour	سلوك مزعج في اللعبة
+Network/ReportUserReasons/OffensiveMessage	رسائل مسيئة/تحرش
+Network/ReportUserReasons/OffensiveUsername	اسم مستخدم مسيء
+Network/ReportUserReasons/Other	أخرى
+Network/SYSTEM	النظام
+Network/Searching for Lobbies	البحث عن لوبيات
+Network/ShowIP	إظهار IP
+Network/ShowLobbyCode	إظهار رمز اللوبي
+Network/Someone left lobby	غادر اللوبي
+Network/SomeoneJoined lobby	انضم للوبي
+Network/Start Hosting	ابدأ الاستضافة
+Network/Steam Friends List	قائمة أصدقاء Steam
+Network/Stop Hosting	أوقف الاستضافة
+Network/Tag/Beginner	مبتدئ
+Network/Tag/Competitive	تنافسي
+Network/Tag/CustomLevels	مراحل مخصصة
+Network/Tag/Fun	مرح
+Network/Text Chat Disabled in options	الدردشة النصية معطلة من الخيارات
+Network/Text Chat and Emotes Disabled in options	الدردشة والتعابير معطلة من الخيارات
+Network/TryingToConnectSteam	محاولة الاتصال بـ Steam
+Network/Twitch Channel Name	اسم قناة Twitch
+Network/Twitch Channel Name Placeholder	(اسم القناة)
+Network/UltimateChickenHorseOnline	ألتميت تشكن هورس أونلاين
+Network/Unmute	إلغاء الكتم
+Network/VoteToKick	تصويت للطرد
+Network/VoteToKickSuccessful	نجح التصويت لطرد {0}
+Network/back	رجوع
+Network/hostControlsRules	المضيف يتحكم بالقواعد
+Network/ipHidden	IP مخفي
+Network/matchfull	المباراة ممتلئة
+Network/next	التالي
+Network/onlinebeta	تجريبي
+Network/port	المنفذ
+Network/prev	السابق
+Network/MatchProgressAFK	غير نشط
+Network/MatchProgressLobby	اللوبي
+Network/CrossPlatformJoinErrorHostSetting	تعذر الانضمام بسبب إعداد اللعب بين المنصات لدى المضيف
+Network/CrossPlatformJoinErrorLocalSetting	تعذر الانضمام بسبب إعداد اللعب بين المنصات لديك
+Network/HostDisabledCrossplay	المضيف عطّل اللعب بين المنصات
+Network/region_name_ap	آسيا والمحيط الهادئ
+Network/region_name_na	أمريكا
+Network/region_name_eu	أوروبا
+Network/region_name_us_east	شرق أمريكا
+Network/region_name_us_west	غرب أمريكا
+Network/region_name_sa	أمريكا الجنوبية
+Network/region_name_ca	آسيا الوسطى
+Network/region_name_af	أفريقيا
+Network/lobby_freeze_code_title	تثبيت رمز الدعوة
+Network/lobby_freeze_code_text	ثبّت رمز اللوبي حتى لا يتغير عند إنشاء لوبي في المرة القادمة. شارك هذا الرمز مع أصدقائك ليتمكنوا من الانضمام.
+Options/Audio	الصوت
+Options/AudioVideo	الصوت والصورة
+Options/Controls/Both	(كلاهما)
+Options/Controls/Chat	دردشة
+Options/Controls/Controls	التحكم
+Options/Controls/Move	حركة
+Options/Controls/SetupControllers	إعداد الأيادي
+Options/Controls/alternate	بديل
+Options/Controls/dance or inventory	رقص / مخزون
+Options/Controls/emoteMenu	قائمة التعابير
+Options/Controls/emoteSelect	اختيار تعبير
+Options/Controls/give up	استسلام / تبديل الوضع
+Options/Controls/jump	قفز
+Options/Controls/move Camera	تحريك الكاميرا
+Options/Controls/pause	إيقاف مؤقت
+Options/Controls/reset	إعادة ضبط
+Options/Controls/rotate blocks	تدوير القطع / تركيز الكاميرا
+Options/Controls/scorecard	لوحة النقاط
+Options/Controls/sprint	ركض
+Options/Controls/standard	قياسي
+Options/Controls/zoom	تقريب
+Options/KeyboardConfiguration	إعداد لوحة المفاتيح
+Options/Languages/Languages	اللغات
+Options/Options/Ambience	الأجواء
+Options/Options/Apply	تطبيق
+Options/Options/BackgroundAudio	الصوت في الخلفية
+Options/Options/Clear Save Data	مسح بيانات الحفظ
+Options/Options/Effects	المؤثرات
+Options/Options/Go to Controls Page	صفحة التحكم
+Options/Options/Go to Languages	اللغات
+Options/Options/Go to Twitch Options	خيارات Twitch
+Options/Options/Graphics	الرسومات
+Options/Options/Music	الموسيقى
+Options/Options/Online Settings	خيارات الأونلاين
+Options/Options/Options	الخيارات
+Options/Options/Paused	متوقف مؤقتاً
+Options/Options/Quality	الجودة
+Options/Options/QualityHi	عالية
+Options/Options/QualityLo	منخفضة
+Options/Options/QualityMed	متوسطة
+Options/Options/QuitAndroid	خروج
+Options/Options/Resolution	الدقة
+Options/Options/Return to Main Menu	العودة للقائمة الرئيسية
+Options/Options/ShowVersion	إظهار الإصدار
+Options/Options/Sound	الصوت
+Options/Options/VSyncOff	إيقاف
+Options/Options/VSyncnOn	تشغيل
+Options/Options/vsync	المزامنة العمودية
+Options/Options/windowed	نافذة
+Options/Paused/ClearLevel	مسح المرحلة
+Options/Paused/End game	إنهاء اللعبة
+Options/Paused/Paused	متوقف مؤقتاً
+Options/Paused/Resume Game	متابعة اللعب
+Options/Paused/Return to Treehouse	العودة لبيت الشجرة
+Options/Start/Are you sure	هل أنت متأكد؟
+Options/Start/BannedNotification	أنت محظور من اللعب الجماعي أونلاين
+Options/Start/BannedReasonTitle	سبب الحظر:
+Options/Start/BannedTipText	سيُرفع الحظر بعد {0} يوم و{1} ساعة.
+Options/Start/BannedTipTextPermanent	الحظر دائم.
+Options/Start/Credits	المطورون
+Options/Start/No	لا
+Options/Start/Play Local	لعب محلي
+Options/Start/Play Online	لعب أونلاين
+Options/Start/Quit to Desktop	الخروج لسطح المكتب
+Options/Start/Start Game	ابدأ اللعبة
+Options/Start/Yes	نعم
+Options/Twitch/Awaiting Valid Channel	بانتظار قناة صالحة
+Options/Twitch/Enable Twitch Voting	تصويت Twitch\n(وضع الحفلة):
+Options/Twitch/Host Controls Twitch Options	المضيف يتحكم بخيارات Twitch.
+Options/Twitch/Joined Successfully	تم الانضمام للقناة بنجاح.
+Options/Twitch/Must be in Party Mode	يجب أن تكون اللعبة في وضع الحفلة لتفعيل تصويت Twitch!
+Options/Twitch/Show Twitch Chat	إظهار دردشة Twitch:
+Options/Twitch/Twitch Options	Twitch
+Options/Twitch/TwitchDescription1	مشاهدو Twitch يصوتون على قطع صندوق الحفلة عند ربط دردشة Twitch باللعبة.\n\nالقائمة الكاملة لكلمات القطع في
+Options/Twitch/TwitchDescription2	شاركها مع مشاهديك!
+Options/WarningTimesNotUploaded	تنبيه: بعض أوقات التحدي لم تُرفع بعد!
+Options/hertz	هرتز
+Options/CrossPlatformPlay	اللعب بين المنصات
+RuleBook/Always	دائماً
+RuleBook/AlwaysAward	امنح دائماً
+RuleBook/Bonus Points	نقاط إضافية:
+RuleBook/Cancel	إلغاء
+RuleBook/ChallengeModeNoPoints	(وضع التحدي بلا نقاط!)
+RuleBook/ChallengeModeNoRules	(وضع التحدي بلا خيارات قواعد)
+RuleBook/ChallengeModeText	تحدي
+RuleBook/CreativeModeText	إبداعي
+RuleBook/Delay	تأخير
+RuleBook/DoublePartyBoxText	صندوق حفلة مضاعف
+RuleBook/FreePlayHasNoRules	(اللعب الحر بلا قواعد)
+RuleBook/FreePlayText	لعب حر
+RuleBook/Game Mode	وضع اللعب
+RuleBook/Game Rules	قواعد اللعبة
+RuleBook/Have fun playing	استمتعوا باللعب!
+RuleBook/How to Play	طريقة اللعب!
+RuleBook/Length Limit	حد الطول
+RuleBook/Lock	قفل
+RuleBook/Locked	مقفول
+RuleBook/Max Rounds	أقصى عدد جولات:
+RuleBook/Max Time	أقصى وقت:
+RuleBook/MinutePlural	{0} دقائق
+RuleBook/MinuteSingular	{0} دقيقة
+RuleBook/NoLimit	بلا حد
+RuleBook/OK	موافق
+RuleBook/Off	إيقاف
+RuleBook/On	تشغيل
+RuleBook/One Block Required	يجب اختيار قطعة واحدة على الأقل للعب!
+RuleBook/OneBlockMessage	يجب تفعيل قطعة واحدة على الأقل!
+RuleBook/PartyBoxTitle	صندوق الحفلة
+RuleBook/PartyModeText	حفلة
+RuleBook/PiecePerRound	القطع في كل جولة
+RuleBook/Placement Timer	مؤقت الوضع
+RuleBook/PointTypes	أنواع النقاط
+RuleBook/PointValue	القيمة
+RuleBook/Points to Win	نقاط الفوز
+RuleBook/Presets/AllVSModes	كل أوضاع المواجهة
+RuleBook/Presets/AlwaysAwardHelpMessage	عادةً لا تُمنح النقاط إذا كانت المرحلة سهلة جداً أو صعبة جداً.\n\nإذا فعّلت "امنح دائماً" ستُمنح النقطة على أي حال.
+RuleBook/Presets/AreYouSureDelete	هل أنت متأكد من حذف هذا الإعداد؟
+RuleBook/Presets/AreYouSureLoad	توجد تغييرات غير محفوظة. هل تريد تحميل إعداد؟
+RuleBook/Presets/AreYouSureOverwrite	سيستبدل هذا الإعداد المختار. هل تريد المتابعة؟
+RuleBook/Presets/AreYouSureResetAll	إعادة كل القواعد للافتراضي؟
+RuleBook/Presets/AutoPick	اختيار تلقائي
+RuleBook/Presets/BlockSettings	احتمالية القطع
+RuleBook/Presets/ConfirmContinue	متابعة
+RuleBook/Presets/ConfirmDelete	حذف
+RuleBook/Presets/ConfirmOverwrite	استبدال
+RuleBook/Presets/ConfirmReset	إعادة ضبط
+RuleBook/Presets/CreativeMode	الوضع الإبداعي
+RuleBook/Presets/Custom	مخصص
+RuleBook/Presets/CustomDescription	إعدادات قواعد مخصصة
+RuleBook/Presets/Default	افتراضي
+RuleBook/Presets/DefaultDescription	5 نقاط، 12 جولة، كل القطع. لا فائز، لا نقاط! سهلة جداً، لا نقاط!
+RuleBook/Presets/Description	الوصف
+RuleBook/Presets/DescriptionPlaceholder	اكتب وصفاً...
+RuleBook/Presets/DisableAll	تعطيل الكل
+RuleBook/Presets/Disabled	معطل
+RuleBook/Presets/DoublePartyBoxAlways	دائماً
+RuleBook/Presets/DoublePartyBoxTwoPlayers	لاعبان
+RuleBook/Presets/EnablePoint	تفعيل النقطة؟
+RuleBook/Presets/Guaranteed	مضمون
+RuleBook/Presets/GuaranteedBlocks	قطع مضمونة
+RuleBook/Presets/HideDisabled	إخفاء المعطل
+RuleBook/Presets/HostCustomizingRules	المضيف يعدّل قواعد اللعبة.
+RuleBook/Presets/HostLoadedBuiltinPreset	حمّل المضيف القواعد الجاهزة "{0}"
+RuleBook/Presets/HostLoadedCustomPreset	حمّل المضيف القواعد المخصصة "{0}"
+RuleBook/Presets/HostLoadedOnePart	استورد المضيف {0} من القواعد "{1}"
+RuleBook/Presets/HostLoadedThreeParts	حمّل المضيف {0} و{1} و{2} من القواعد {3}
+RuleBook/Presets/HostLoadedTwoParts	استورد المضيف {0} و{1} من القواعد "{2}"
+RuleBook/Presets/HostResetAllRules	أعاد المضيف القواعد للإعداد الافتراضي.
+RuleBook/Presets/Limitless	بلا حدود
+RuleBook/Presets/LimitlessDescription	العب بلا مؤقتات ولا حد للجولات
+RuleBook/Presets/LivePlural	أرواح
+RuleBook/Presets/LiveSingular	روح
+RuleBook/Presets/LivesPerRound	تلقائي (لكل جولة)
+RuleBook/Presets/Load	تحميل
+RuleBook/Presets/LoadTitle	اختر الإعداد للتحميل
+RuleBook/Presets/Loser	الخاسر الأكبر
+RuleBook/Presets/LoserDescription	اكسب نقاطاً أكثر بترك الآخرين ينهون أولاً، لكن لا تنتظر طويلاً!
+RuleBook/Presets/Match	مباراة
+RuleBook/Presets/NameEntryTitle	حفظ باسم...
+RuleBook/Presets/NamePlaceholder	اكتب اسماً...
+RuleBook/Presets/NewPreset	إعداد جديد
+RuleBook/Presets/NoDescription	(بلا وصف)
+RuleBook/Presets/Open	تحميل...
+RuleBook/Presets/PageResetToDefault	أُعيدت الصفحة "{0}" للقيم الافتراضية.
+RuleBook/Presets/Parkour	باركور
+RuleBook/Presets/ParkourDescription	بلا فخاخ! تسابقوا على المنصات حتى النهاية.
+RuleBook/Presets/PartyBoxMode	وضع صندوق الحفلة
+RuleBook/Presets/PartyMode	وضع الحفلة
+RuleBook/Presets/PointSettings	إعدادات النقاط
+RuleBook/Presets/Points	النقاط
+RuleBook/Presets/Preset	إعداد جاهز
+RuleBook/Presets/Race	سباق
+RuleBook/Presets/RaceDescription	اكسب نقاطاً بالوصول للنهاية قبل خصومك.
+RuleBook/Presets/Random	عشوائي
+RuleBook/Presets/ResetPageToDefaults	إعادة للافتراضي
+RuleBook/Presets/ResetToDefault	إعادة للافتراضي
+RuleBook/Presets/Respawn	العودة للحياة
+RuleBook/Presets/RespawnPlural	مرات عودة
+RuleBook/Presets/RespawnSingular	عودة
+RuleBook/Presets/RespawnsPerRound	يدوي (لكل جولة)
+RuleBook/Presets/RespawnsPermatch	يدوي (لكل مباراة)
+RuleBook/Presets/RulePresets	إعدادات القواعد الجاهزة
+RuleBook/Presets/RulesetNameTooLong	اسم القواعد طويل جداً
+RuleBook/Presets/Save	حفظ
+RuleBook/Presets/SaveAs	حفظ باسم...
+RuleBook/Presets/SaveBlocks	حفظ القطع
+RuleBook/Presets/SaveGameRules	حفظ قواعد اللعبة
+RuleBook/Presets/SavePoints	حفظ النقاط
+RuleBook/Presets/SaveRules	حفظ القواعد
+RuleBook/Presets/SaveTitle	حفظ الإعداد الحالي
+RuleBook/Presets/SelectWhat	اختر ما تريد تحميله:
+RuleBook/Presets/ShowDisabled	إظهار المعطل
+RuleBook/Presets/Standard	قياسي
+RuleBook/Presets/Tournament	بطولة
+RuleBook/Presets/TournamentDescription	قواعد البطولات الرسمية التي صنعها المجتمع.
+RuleBook/ReportText/BrokenLevel	مرحلة معطوبة
+RuleBook/ReportText/CopyrightInfringement	انتهاك حقوق النشر
+RuleBook/ReportText/Delete	حذف
+RuleBook/ReportText/InappropriateContent	محتوى غير لائق
+RuleBook/ReportText/InappropriateTitle	عنوان غير لائق
+RuleBook/ReportText/NotesReason	ملاحظات/سبب
+RuleBook/ReportText/Other	أخرى (حدد)
+RuleBook/ReportText/PersonalInformation	معلومات شخصية
+RuleBook/ReportText/ReportLevelTitle	الإبلاغ عن مرحلة
+RuleBook/ReportText/SelectReason	اختر سبب الإبلاغ:
+RuleBook/ReportText/Spam	رسائل مزعجة
+RuleBook/ReportText/Submit	إرسال
+RuleBook/Reset to Default Settings	إعادة للإعدادات الافتراضية
+RuleBook/RoundNoCap	جولة
+RuleBook/RoundPlural	{0} جولات
+RuleBook/RoundSingular	{0} جولة
+RuleBook/Rounds	الجولات
+RuleBook/Rule Book	كتاب القواعد
+RuleBook/RulesAndModifiers	القواعد والمعدّلات
+RuleBook/RunTimerLimit	حد وقت الركض
+RuleBook/Table of Contents	المحتويات
+RuleBook/Time	الوقت
+RuleBook/TwoPlayers	لاعبان
+RuleBook/Unlock	فتح
+RuleBook/by Horse and Chicken	بقلم: الحصان والدجاجة
+RuleBook/minutesAbbreviation	د
+RuleBook/pgabrev	ص.
+RuleBook/secondsAbbreviation	ث
+Scoreboard/Challenge/AllCoins	كل العملات
+Scoreboard/Challenge/BackToTreehouse	العودة لبيت الشجرة
+Scoreboard/Challenge/ConnectionFailed	فشل الاتصال بخوادم اللعبة!\nسيُرفع وقتك عند عودة الاتصال.
+Scoreboard/Challenge/ErrorUploadingTime	حدث خطأ أثناء رفع وقتك.
+Scoreboard/Challenge/Fastest	الأسرع
+Scoreboard/Challenge/Favourite	المفضلة
+Scoreboard/Challenge/GroupAverage	متوسط المجموعة
+Scoreboard/Challenge/LevelNotOnlineMsg	لم يُسجل الوقت. ارفع هذه المرحلة إلى LevelNET من صفحة "المرحلة المحمّلة" لتفعيل لوحة الصدارة.
+Scoreboard/Challenge/PlayerTimes	أوقات اللاعبين
+Scoreboard/Challenge/Rate	قيّم
+Scoreboard/Challenge/RecordType/GroupBestAllCoin	أفضل رقم جديد للمجموعة بكل العملات
+Scoreboard/Challenge/RecordType/GroupBestBoth	أفضل رقم مطلق جديد للمجموعة
+Scoreboard/Challenge/RecordType/GroupBestFastest	أفضل رقم جديد للمجموعة
+Scoreboard/Challenge/RecordType/PersonalBestAllCoin	أفضل رقم شخصي جديد بكل العملات
+Scoreboard/Challenge/RecordType/PersonalBestBoth	أفضل رقم شخصي مطلق جديد
+Scoreboard/Challenge/RecordType/PersonalBestFastest	أفضل رقم شخصي جديد
+Scoreboard/Challenge/RecordType/WorldRecordAllCoin	رقم عالمي جديد بكل العملات!
+Scoreboard/Challenge/RecordType/WorldRecordBoth	رقم عالمي مطلق جديد!
+Scoreboard/Challenge/RecordType/WorldRecordFastest	رقم عالمي جديد!
+Scoreboard/Challenge/Report	إبلاغ
+Scoreboard/Challenge/Retry	إعادة المحاولة
+Scoreboard/Challenge/YourBest	أفضل وقت لك:
+Scoreboard/Text/Except Coins	(ما عدا العملات)
+Scoreboard/Text/No Winner No points	لا فائز! لا نقاط!
+Scoreboard/Text/NoPoints	لا نقاط!
+Scoreboard/Text/SomeExceptions	(مع بعض الاستثناءات...)
+Scoreboard/Text/Too Easy No Points	سهلة جداً! لا نقاط!
+Scoreboard/Text/Underdog	المستضعف
+Scoreboard/Text/WIN	فوز!
+Scoreboard/pointType/coin	عملة
+Scoreboard/pointType/comeback	عودة
+Scoreboard/pointType/first	الأول
+Scoreboard/pointType/fourth	الرابع
+Scoreboard/pointType/goal	الهدف
+Scoreboard/pointType/postmortem	بعد الموت
+Scoreboard/pointType/second	الثاني
+Scoreboard/pointType/solo	منفرد
+Scoreboard/pointType/third	الثالث
+Scoreboard/pointType/trap	فخ
+Snapshot/AMessage/CantSaveLevel	لا يمكن حفظ المرحلة: لا توجد قطعة الهدف!
+Snapshot/AddToFavorites	المفضلة
+Snapshot/AnonymousUserCreateNew	هذا الرمز أنشأه مستخدم مجهول. لنشر المرحلة في المتصفح، أنشئ رمز مرحلة جديداً.
+Snapshot/AnonymousUserMessage	هذا الرمز أنشأه مستخدم آخر.
+Snapshot/ArchivedLevelCaption	مرحلة مؤرشفة
+Snapshot/ClearSlot	مسح الكل
+Snapshot/Code	الرمز:
+Snapshot/CodeInstructions	يمكنك استخدام الرمز أدناه لمشاركة هذه المرحلة مع الآخرين.
+Snapshot/CodeNotValidated	تعذر التحقق من الرمز.
+Snapshot/CodeTabTitle	أدخل رمزاً
+Snapshot/CopyCode	نسخ الرمز
+Snapshot/CopyToClipBoard	نسخ الرمز للحافظة
+Snapshot/CouldNotDelete	تعذر حذف الملف
+Snapshot/CurrentSnapshot	المرحلة المحمّلة
+Snapshot/DataMightNotBeSaved	حدث خطأ أثناء حفظ مراحلك. قد تضيع التغييرات عند إعادة تشغيل اللعبة.
+Snapshot/Delete	حذف
+Snapshot/DeleteQuestion	حذف؟
+Snapshot/Empty	فارغ
+Snapshot/ErrorLoadingFromDisk	خطأ في تحميل المرحلة من القرص
+Snapshot/ErrorSavingFile	حدث خطأ أثناء حفظ الملف.
+Snapshot/ErrorTooBig	هذه المرحلة تحتوي على قطع كثيرة جداً لمشاركتها أونلاين!
+Snapshot/ErrorUploadingSnapshot	خطأ أثناء رفع المرحلة
+Snapshot/ErrorUploadingSnapshotNoConnection	تعذر رفع المرحلة: لا يوجد اتصال بالشبكة
+Snapshot/ErrorWhileRenamingFile	خطأ أثناء إعادة تسمية الملف
+Snapshot/FavoritesTabTitle	المفضلة
+Snapshot/FileAlreadyExists	يوجد ملف بهذا الاسم بالفعل
+Snapshot/GetCode	احصل على رمز
+Snapshot/GetCodeinstructions	لم تُشارك هذه المرحلة بعد. اضغط "احصل على رمز" لرفعها!
+Snapshot/GetShareableCode	ارفع إلى LevelNET
+Snapshot/GettingCode	جارٍ الحصول على الرمز...
+Snapshot/InputSnapshotCode	أدخل رمز المرحلة
+Snapshot/InvalidCharacters	أحرف غير صالحة في اسم الملف
+Snapshot/InvalidCode	رمز غير صالح!
+Snapshot/LevelFullness	امتلاء المرحلة:
+Snapshot/LevelIsArchivedNotice	هذه المرحلة مؤرشفة. يجب حفظ نسخة محلية للعبها.
+Snapshot/LevelName	اسم المرحلة:
+Snapshot/Load	تحميل
+Snapshot/LocalSaveIndicator	(محلي)
+Snapshot/LocalSnapshotsTabTitle	المراحل المحلية
+Snapshot/LookingUpCode	جارٍ البحث عن الرمز...
+Snapshot/Name	الاسم
+Snapshot/NameYourSnapshot	سمِّ مرحلتك
+Snapshot/NoGoalBlock	لا يمكن حفظ المرحلة: لا توجد قطعة الهدف!
+Snapshot/Paste	لصق
+Snapshot/PlayLevel	العب المرحلة
+Snapshot/Publish	نشر
+Snapshot/Published	منشورة
+Snapshot/Publishing	جارٍ النشر
+Snapshot/RecentCodesTabTitle	الرموز الأخيرة
+Snapshot/Remove	إزالة
+Snapshot/RemoveFavorite	إزالة من المفضلة
+Snapshot/RemoveQuestion	إزالة؟
+Snapshot/Rename	إعادة تسمية
+Snapshot/RequestError	حدث خطأ في الطلب.
+Snapshot/SaveALocalCopy	احفظ نسخة محلية
+Snapshot/SaveLocal	حفظ محلي
+Snapshot/SaveModifiersTooltipOff	لا تحفظ المعدّلات مع المرحلة
+Snapshot/SaveModifiersTooltipOn	احفظ المعدّلات مع المرحلة
+Snapshot/SaveShare/ChallengeType	تحدي
+Snapshot/SaveShare/LevelType	نوع المرحلة
+Snapshot/SaveShare/Local	محلياً
+Snapshot/SaveShare/LocalSaveScoreWarning	لن تُحفظ أوقات وضع التحدي للمراحل المحلية. احفظ المرحلة أونلاين لتفعيل لوحة الصدارة.
+Snapshot/SaveShare/Or	أو
+Snapshot/SaveShare/PlayLevel	العب المرحلة
+Snapshot/SaveShare/Privacy	الخصوصية
+Snapshot/SaveShare/Public	عامة
+Snapshot/SaveShare/RestrictionNoOfflineUGC	الحفظ المحلي معطل حالياً لأن لاعباً سجّل الخروج أو لديه قيود على الحساب
+Snapshot/SaveShare/RestrictionNoOnlineUGC	مشاركة المراحل أونلاين معطلة حالياً لأن لاعباً سجّل الخروج أو لديه قيود على الحساب
+Snapshot/SaveShare/Share	أونلاين
+Snapshot/SaveShare/SnapshotLimitCalculating	جارٍ الحساب...
+Snapshot/SaveShare/SnapshotLimitHeading	مساحة الحفظ المحلي:
+Snapshot/SaveShare/SnapshotLimitReached	تعذر الحفظ: وصلت للحد الأقصى من المراحل المحلية ({0})
+Snapshot/SaveShare/Unlisted	غير مدرجة
+Snapshot/SaveShare/VersusType	حفلة
+Snapshot/SaveShare/WhereShouldThisLevel	أين تريد حفظ هذه المرحلة؟
+Snapshot/SaveSnapshot	حفظ ومشاركة المرحلة
+Snapshot/SavedFileAs	حُفظ الملف باسم
+Snapshot/SavedSnapshot	المرحلة المحفوظة:
+Snapshot/SavingFileAs	جارٍ الحفظ باسم
+Snapshot/SavingSnapshot	جارٍ حفظ المرحلة:
+Snapshot/ShareLimitMaxMessage	وصلت للحد الأقصى لحجم المشاركة.
+Snapshot/ShareLimitMessage	حد حجم المشاركة:
+Snapshot/ShareableCodeClipboard	نُسخ رمز المشاركة للحافظة
+Snapshot/SnapshotDescription	استخدم جهاز تحميل المراحل تحت بيت الشجرة لتحميل المراحل المحفوظة وإدخال رموز شاركها لاعبون آخرون.
+Snapshot/SnapshotLoader	محمّل المراحل
+Snapshot/SpeficyFilename	يجب تحديد اسم للملف
+Snapshot/TerminalLocked	الجهاز مقفول، يرجى التواصل مع مسؤول بيت الشجرة
+Snapshot/Tip/Challenge	مرحلة جاهزة تختبر السرعة والمهارة في وضع التحدي.
+Snapshot/Tip/Local	احفظ مرحلتك على جهازك.
+Snapshot/Tip/LocalConsole	احفظ مرحلتك على جهازك
+Snapshot/Tip/Name	سمِّ مرحلتك اسماً ممتعاً ومعبّراً.
+Snapshot/Tip/Online	ارفع مرحلتك إلى خوادم LevelNET السحابية.
+Snapshot/Tip/Party	مرحلة للعب العادي في ألتميت تشكن هورس، مع مساحة للبناء جولة بعد جولة.
+Snapshot/Tip/Public	شارك مرحلتك مع العالم. يمكن للاعبين الآخرين إيجادها وتقييمها.
+Snapshot/Tip/Unlisted	تُرفع مرحلتك للخادم، لكن لا يمكن الوصول إليها إلا برمز تشاركه أنت.
+Snapshot/Upload	رفع
+Snapshot/Uploaded	مرفوعة
+Snapshot/Uploading	جارٍ رفع المرحلة...
+Snapshot/UploadingSnapshot	جارٍ رفع المرحلة...
+Snapshot/UserInfo/ShowLevelsBy	إظهار مراحل
+Snapshot/UserInfo/ShowProfileFor	إظهار ملف
+Snapshot/WarningFull	تحذير!\nلا يمكن مشاركة هذه المرحلة أونلاين لأنها تحتوي على قطع كثيرة جداً!
+Snapshot/YouAreCurrentlyPlaying	بدأت تلعب:
+Snapshot/localSnapshot	(حفظ محلي)
+Snapshot/noSnapshotsFound	(لا توجد مراحل)
+Snapshot/optional	(اختياري)
+Snapshot/share	مشاركة
+Snapshot/fullLevelCantShare	لا يمكن نشر هذه المرحلة أونلاين
+Stats/Animal Stats	إحصائيات الشخصيات
+Stats/Arrow	سهم
+Stats/Barbwire	سلك شائك
+Stats/Black Hole	ثقب أسود
+Stats/BombsExploded	قنابل انفجرت:
+Stats/CharacterUnlocked	الشخصيات المفتوحة
+Stats/CoinsCollect	العملات المجموعة:
+Stats/ComebackPointStat	نقاط العودة:
+Stats/CreativeModegamesPlayed	إبداعي
+Stats/Death by	الموت بسبب
+Stats/Deaths	الوفيات
+Stats/DistanceRun	مسافة الركض:
+Stats/Fan Propeller	مروحة
+Stats/Flaming Tennisball	كرة تنس مشتعلة
+Stats/Flipping block	قطعة متقلبة
+Stats/GamesPlayed	الألعاب
+Stats/Goals	الأهداف
+Stats/HockeyPuck	قرص هوكي
+Stats/Item Stats	إحصائيات القطع
+Stats/Jumps	القفزات:
+Stats/LargeContraptions	آلات كبيرة مبنية:
+Stats/Level Stats	إحصائيات المراحل
+Stats/LevelsUnlocked	المراحل المفتوحة
+Stats/Linear Saw	منشار خطي
+Stats/OutfitsUnlocked	الأزياء المفتوحة
+Stats/PartyModeGamesPlayed	حفلة
+Stats/Pieces Destroyed	قطع مدمرة:
+Stats/PiecesGlued	قطع ملصوقة:
+Stats/PiecesPlaced	قطع موضوعة:
+Stats/PostMortemPointsStat	نقاط بعد الموت:
+Stats/PressureTriggerSpikes	أشواك الضغط
+Stats/Punching Plant	النبتة الملاكمة
+Stats/ResetAllData	إعادة ضبط كل الإحصائيات ومسح التقدم
+Stats/ResetConfirmMessage	هل أنت متأكد؟
+Stats/ResetConfirmMessage2	متأكد تماماً؟
+Stats/Rounds	الجولات
+Stats/SoloPointsStat	نقاط منفردة:
+Stats/SpikeBall	كرة شائكة
+Stats/Spinning Saw	منشار دوار
+Stats/Spring Bounces	قفزات على النابض:
+Stats/StatTitle	الإحصائيات
+Stats/Teleports	مرات الانتقال:
+Stats/Time	الوقت
+Stats/Total	المجموع
+Stats/TotalDeaths	الوفيات
+Stats/TotalGameTime	إجمالي وقت اللعب
+Stats/TotalSuccess	النجاح
+Stats/Trap points	نقاط الفخاخ:
+Stats/Traps Placed	فخاخ موضوعة:
+Stats/Wins	الانتصارات
+Stats/WreckingBall	كرة الهدم
+Twitch Voting/Channel	القناة
+Twitch Voting/Item Courtesy Of	القطعة مقدمة من:
+Twitch Voting/Must be in Party Mode	تصويت Twitch يتطلب وضع الحفلة!
+Twitch Voting/No Votes Cast	لم يصوّت أحد.
+Twitch Voting/Num Votes	أصوات
+Twitch Voting/Num Votes Singular	صوت
+Twitch Voting/Twitch Votes	أصوات Twitch
+Twitch Voting/User Voted	{0} صوّت!
+Twitch Voting/Waiting for votes	بانتظار الأصوات...
+UndergroundComputer/By	بواسطة:
+UndergroundComputer/ClearHistory	حذف من السجل
+UndergroundComputer/CurrentModeColon	الوضع الحالي:
+UndergroundComputer/CustomSearch	بحث مخصص...
+UndergroundComputer/DeleteFailed	مشكلة في حذف المرحلة
+UndergroundComputer/DeleteFile	حذف الملف
+UndergroundComputer/Difficulty/Any	أي صعوبة
+UndergroundComputer/Difficulty/DifficultyTitle	الصعوبة:
+UndergroundComputer/Difficulty/Easy	سهلة
+UndergroundComputer/Difficulty/Hard	صعبة
+UndergroundComputer/Difficulty/Medium	متوسطة
+UndergroundComputer/ErrorParsingFile	خطأ في قراءة الملف
+UndergroundComputer/ErrorSubmittingReport	خطأ في إرسال البلاغ.
+UndergroundComputer/ErrorWithSearch	خطأ في البحث. حاول لاحقاً.
+UndergroundComputer/Filter/Advanced	متقدم
+UndergroundComputer/Filter/CustomSearch	بحث مخصص...
+UndergroundComputer/Filter/Favourites	المفضلة
+UndergroundComputer/Filter/Featured	مميزة
+UndergroundComputer/Filter/FilterTitle	تصفية:
+UndergroundComputer/Filter/Flagged	المُبلّغ عنها (الأحدث)
+UndergroundComputer/Filter/LocalLevels	المراحل المحلية
+UndergroundComputer/Filter/MostPlayed	الأكثر لعباً
+UndergroundComputer/Filter/MostReported	الأكثر بلاغات
+UndergroundComputer/Filter/MyLevels	مراحلي
+UndergroundComputer/Filter/Newest	الأحدث
+UndergroundComputer/Filter/Randomized	عشوائية
+UndergroundComputer/Filter/Recent	الأخيرة
+UndergroundComputer/Filter/TopRated	الأعلى تقييماً
+UndergroundComputer/Filter/Trending	الرائجة
+UndergroundComputer/FirstClear	أول من أنهاها:
+UndergroundComputer/Leaderboard	لوحة الصدارة:
+UndergroundComputer/LevelDeleted	حُذفت المرحلة
+UndergroundComputer/LevelNotFound	لم يتم العثور على المرحلة
+UndergroundComputer/LevelRenamed	أُعيدت تسمية المرحلة
+UndergroundComputer/LevelTypeDropDown	النوع:
+UndergroundComputer/ListingLevelsBy	عرض مراحل:
+UndergroundComputer/ModifiersEnabledNo	المعدّلات مفعلة: لا
+UndergroundComputer/ModifiersEnabledYes	المعدّلات مفعلة: نعم
+UndergroundComputer/NoLevelLoaded	لا توجد مرحلة محمّلة
+UndergroundComputer/NoThumbnail	لا توجد صورة مصغرة
+UndergroundComputer/QuickPlay	لعب سريع
+UndergroundComputer/Rename	إعادة تسمية
+UndergroundComputer/RenamedFailed	فشلت إعادة التسمية
+UndergroundComputer/ReportDeleted	حُذف البلاغ
+UndergroundComputer/ReportSubmitted	أُرسل البلاغ
+UndergroundComputer/RestrictedUGCParental	الوصول لمحتوى المستخدمين مقيّد حالياً بسبب الرقابة الأبوية.
+UndergroundComputer/RestrictedUGCProfile	الوصول لمحتوى المستخدمين مقيّد حالياً لأن بعض اللاعبين سجّلوا الخروج أو لديهم قيود رقابة أبوية.
+UndergroundComputer/Search	بحث
+UndergroundComputer/Share/Back	رجوع
+UndergroundComputer/Share/HideUnpublished	لإخفاء هذه المرحلة عن اللاعبين الآخرين، اضغط "إلغاء النشر" أدناه. ستصبح غير مدرجة ولن تظهر في البحث، ولن يصل إليها إلا من لديه رمزها.
+UndergroundComputer/Share/LevelStatusPlublished	حالة المرحلة: منشورة
+UndergroundComputer/Share/LevelStatusUnListed	حالة المرحلة: غير مدرجة
+UndergroundComputer/Share/LoadingData	جارٍ تحميل البيانات...
+UndergroundComputer/Share/NotSharedYet	لم تُشارك هذه المرحلة بعد. اضغط "احصل على رمز" لرفعها
+UndergroundComputer/Share/Unpublish	إلغاء النشر
+UndergroundComputer/ShowAllLevels	إظهار: كل المراحل
+UndergroundComputer/ShowOnlyModifiers	إظهار: المراحل ذات المعدّلات فقط
+UndergroundComputer/ShowOnlyPublished	إظهار المراحل المنشورة فقط
+UndergroundComputer/ShowWithoutModifiers	إظهار: المراحل بدون معدّلات فقط
+UndergroundComputer/Stats/Anonymous	مجهول
+UndergroundComputer/Stats/Attempts	المحاولات: {0}
+UndergroundComputer/Stats/Code	الرمز:
+UndergroundComputer/Stats/CompletedBy	أنهاها: {0}% من اللاعبين
+UndergroundComputer/Stats/CompletedNoData	أنهاها: لا توجد بيانات
+UndergroundComputer/Stats/DaysAgo	أيام مضت
+UndergroundComputer/Stats/LevelPointsPlural	{0} نقطة
+UndergroundComputer/Stats/LevelPointsSingular	{0} نقاط
+UndergroundComputer/Stats/Played	لُعبت:
+UndergroundComputer/Stats/PlayedTime	مرة
+UndergroundComputer/Stats/PlayedTimes	مرات
+UndergroundComputer/Stats/Published	نُشرت:
+UndergroundComputer/Stats/RatingHeading	التقييم:
+UndergroundComputer/Stats/Successes	النجاحات: {0} ({1}%)
+UndergroundComputer/Stats/Unpublished	(غير منشورة)
+UndergroundComputer/Time/Day	منذ يوم
+UndergroundComputer/Time/Days	أيام مضت
+UndergroundComputer/Time/Hr	منذ ساعة
+UndergroundComputer/Time/Hrs	ساعات مضت
+UndergroundComputer/Time/JustNow	الآن
+UndergroundComputer/Time/Min	منذ دقيقة
+UndergroundComputer/Time/Mins	دقائق مضت
+UndergroundComputer/Type	الوضع المقترح:
+UndergroundComputer/Type/AllTypes	كل الأنواع
+UndergroundComputer/Uploaded/AnyTime	أي وقت
+UndergroundComputer/Uploaded/PastDay	آخر يوم
+UndergroundComputer/Uploaded/PastMonth	آخر شهر
+UndergroundComputer/Uploaded/PastWeek	آخر أسبوع
+UndergroundComputer/Uploaded/UploadedTitle	رُفعت:
+UndergroundComputer/View	عرض:
+UndergroundComputer/DeleteWarning	ستُحذف المرحلة نهائياً. لا يمكن التراجع عن هذا ولا استعادة المرحلة. هل أنت متأكد؟
+UndergroundComputer/DeleteConfirm	حُذفت المرحلة
+UndergroundComputer/CustomLevels	مراحل مخصصة
+UnlockableText/Axolotl	زي الأكسولوتل للحرباء
+UnlockableText/BlackSheep	زي الكبش للخروف
+UnlockableText/Bunny Propeller	قبعة المروحة للأرنب
+UnlockableText/Bunny Tutu	تنورة الباليه للأرنب
+UnlockableText/BunnyUmbrella	مظلة الأرنب
+UnlockableText/Chameleon Cape	عباءة الحرباء
+UnlockableText/Chameleon Goggles	نظارات الحرباء
+UnlockableText/ChameleonShirt	قميص الحرباء
+UnlockableText/Character Unlock Lower Text	يريد أن يلعب
+UnlockableText/Chicken Mohawk	تسريحة الموهوك للدجاجة
+UnlockableText/Chicken Suspenders	حمالات الدجاجة
+UnlockableText/ChickenArara	زي الببغاء للدجاجة
+UnlockableText/ChickenFootballHelmet	خوذة الكرة للدجاجة
+UnlockableText/ElephantAerobics	ملابس الرياضة للفيل
+UnlockableText/ElephantHeadband	عصابة رأس الفيل
+UnlockableText/ElephantOxpecker	صديق الفيل الطائر
+UnlockableText/ForPlayer	لـ
+UnlockableText/Horse Bowtie	ربطة عنق الحصان
+UnlockableText/Horse Top Hat	قبعة الحصان الطويلة
+UnlockableText/HorseZebra	زي الحمار الوحشي للحصان
+UnlockableText/Level Unlock Lower Text	اكتُشفت مرحلة
+UnlockableText/Mammoth	زي الماموث للفيل
+UnlockableText/MonkeyBackpack	حقيبة القرد
+UnlockableText/MonkeyChefHat	قبعة الطباخ للقرد
+UnlockableText/MonkeyLetterman	جاكيت القرد
+UnlockableText/Outfit Unlock Lower Text	فُتح زي جديد
+UnlockableText/Raccon NeckTie	ربطة عنق الراكون
+UnlockableText/Raccoon Crown	تاج الراكون
+UnlockableText/RaccoonHoodie	هودي الراكون
+UnlockableText/RedPanda	زي الباندا الحمراء للراكون
+UnlockableText/RegularBunny	زي الأرنب غير الآلي
+UnlockableText/RobotMonkey	الزي الآلي للقرد
+UnlockableText/Sheep Party hat	قبعة الحفلة للخروف
+UnlockableText/Sheep Sash	وشاح الخروف
+UnlockableText/SheepGlasses	نظارات الخروف
+UnlockableText/Skunk	زي الظربان للسنجاب
+UnlockableText/Squirrel Headphones	سماعات السنجاب
+UnlockableText/Squirrel Rainboots	جزمة السنجاب
+UnlockableText/SquirrelWingsuit	بدلة الطيران للسنجاب
+UnlockableText/SnakeScarf	وشاح الثعبان
+UnlockableText/SnakeHoverboard	لوح الثعبان الطائر
+UnlockableText/SnakeCap	قبعة الثعبان
+UnlockableText/Cobra	زي الكوبرا للثعبان
+UnlockableText/Triceratops	زي الترايسيراتوبس لفرس النهر
+UnlockableText/HippoBoots	حذاء رعاة البقر لفرس النهر
+UnlockableText/HippoFloaty	عوامة فرس النهر
+UnlockableText/HippoBalloon	بالون فرس النهر
+UnlockableText/HorseRaceDay	زي السباق للحصان
+UnlockableText/Armadillo	زي الأرماديلو للسلحفاة
+UnlockableText/TurtleHelmet	خوذة السلحفاة
+UnlockableText/TurtleNinjaStripes	زي النينجا للسلحفاة
+UnlockableText/TurtlePirateCostume	زي القرصان للسلحفاة
+UnlockableText/PandaMailHat	قبعة ساعي البريد للباندا
+UnlockableText/PandaMailBag	حقيبة البريد للباندا
+UnlockableText/PandaVikingHat	خوذة الفايكنغ للباندا
+UnlockableText/PandaVikingBody	بدلة الفايكنغ للباندا
+UnlockableText/FoxHeadband	عصابة رأس الثعلب
+UnlockableText/FoxScarf	وشاح الثعلب
+UnlockableText/FoxFireTail	ذيل النار للثعلب
+UnlockableText/DireWolf	زي الذئب الرهيب للثعلب
+UnlockableText/PlatypusPan	قبعة المقلاة لخلد الماء
+UnlockableText/PlatypusHood	قلنسوة خلد الماء
+UnlockableText/PlatypusOveralls	أفرول خلد الماء
+UnlockableText/Toucan	زي الطوقان لخلد الماء
+UnlockableText/PlatypusJesterBoots	حذاء المهرج لخلد الماء
+@Connection to Lobby	الاتصال بالردهة
+@Loading Treehouse	تحميل بيت الشجرة
+@Hurry	أسرع
+@Sad	حزين
+@Happy	سعيد
+@Angry	غاضب
+@modded Score Balancer	موازن النقاط (مود)
+@Mode: Game Mode	الوضع: وضع اللعب
